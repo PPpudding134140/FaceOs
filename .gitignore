@@ -1,0 +1,28 @@
+*.iml
+.gradle
+.idea/
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local one-off diagnostic scripts (kept locally, not part of the source tree)
+/check_scrfd.py
+/verify_scrfd.py
+
+# IDE / local caches and screenshots
+.kotlin/
+.screenshots/
